@@ -3,6 +3,30 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.18.25](https://github.com/samchen08/vtj.pro/compare/vtj-plugin@0.18.24...vtj-plugin@0.18.25) (2026-07-18)
+
+**Note:** Version bump only for package vtj-plugin
+
+
+
+
+
+## [0.18.24](https://github.com/samchen08/vtj.pro/compare/vtj-plugin@0.18.23...vtj-plugin@0.18.24) (2026-07-15)
+
+**Note:** Version bump only for package vtj-plugin
+
+
+
+
+
+## [0.18.23](https://github.com/samchen08/vtj.pro/compare/vtj-plugin@0.18.22...vtj-plugin@0.18.23) (2026-07-14)
+
+**Note:** Version bump only for package vtj-plugin
+
+
+
+
+
 ## [0.18.22](https://github.com/samchen08/vtj.pro/compare/vtj-plugin@0.18.21...vtj-plugin@0.18.22) (2026-07-11)
 
 **Note:** Version bump only for package vtj-plugin

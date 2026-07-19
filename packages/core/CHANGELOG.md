@@ -3,6 +3,30 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.18.25](https://gitee.com/newgateway/vtj/compare/@vtj/core@0.18.24...@vtj/core@0.18.25) (2026-07-18)
+
+**Note:** Version bump only for package @vtj/core
+
+
+
+
+
+## [0.18.24](https://gitee.com/newgateway/vtj/compare/@vtj/core@0.18.23...@vtj/core@0.18.24) (2026-07-15)
+
+**Note:** Version bump only for package @vtj/core
+
+
+
+
+
+## [0.18.23](https://gitee.com/newgateway/vtj/compare/@vtj/core@0.18.22...@vtj/core@0.18.23) (2026-07-14)
+
+**Note:** Version bump only for package @vtj/core
+
+
+
+
+
 ## [0.18.22](https://gitee.com/newgateway/vtj/compare/@vtj/core@0.18.21...@vtj/core@0.18.22) (2026-07-11)
 
 **Note:** Version bump only for package @vtj/core
