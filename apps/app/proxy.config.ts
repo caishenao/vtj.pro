@@ -1,6 +1,6 @@
 export default {
   '/api': {
-    target: 'http://localhost:9527',
+    target: 'http://localhost:8000',
     changeOrigin: true,
     ws: true
   }
